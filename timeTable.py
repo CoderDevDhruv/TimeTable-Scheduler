@@ -150,7 +150,7 @@ def generate_timetable(max_attempts=200, seed=None):
 
 def print_grid(grid):
     df = pd.DataFrame(grid, index=ROWS)[DAYS]
-    print("\ TIMETABLE FOR TYCSE_A ")
+    print("\n TIMETABLE FOR TYCSE_A ")
     print("=" * 120)
     print(df.to_string())
     print("=" * 120)
